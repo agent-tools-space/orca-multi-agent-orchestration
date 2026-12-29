@@ -10,10 +10,8 @@
 | Codex | Luna | Terra、Sol | Sol | Astra |
 | Claude Code | Haiku | Sonnet | Opus | Fable |
 | Antigravity | Helium | Hydrogen | Neon | Carbon |
-| Muse | 既定モデル例外 | 既定モデル例外 | 既定モデル例外 | 既定モデル例外 |
 
 ## 使い分け
 
 - 同じモデルが複数階層に現れる場合は、effortと課題の明確さで使い分ける。Codexでは、明確な通常実装はTerra、またはSolの通常effortを日常とし、曖昧さや失敗損失が高い場合はSolの高effortを強力とする。
-- Museは階層対応が未確認のため既定モデル例外とする。カタログとの不一致報告の対象外とし、実際に使ったモデルとeffortを記録する。階層指定が必要な場合は、起動時に選択可能なモデルを確認してから割り当てる。
 - effortの選択肢と表記はエージェントとモデルで異なる。起動時に選択可能な値を「低／通常／高／最高」へ対応付け、実際に使った表記を記録する。対応付けできない場合は、既定のeffortを使い、その旨を記録する。
